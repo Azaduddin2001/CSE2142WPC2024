@@ -5,6 +5,13 @@ import java.util.*;
 
 public class EmployeeManager {
     public static void main(String[] args) {
+
+        if (args.length == 0) {
+            System.out.println("Error: No arguments provided!");
+            System.out.println("Usage: java EmployeeManager <option>");
+            return;
+        }
+
         // Check arguments
         if (args[0].equals("l")) {
             System.out.println("Loading data ...");
